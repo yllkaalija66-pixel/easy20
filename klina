@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Homepage</title>
+
+    <style>
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #f1c40f;
+        }
+
+        header h1 {
+            margin-top: 10px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #34495e;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        /* Main Content */
+        main {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .content {
+            background-color: white;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 900px;
+            border-radius: 10px;
+        }
+
+        .content img {
+            width: 100%;
+            max-width: 400px;
+            margin: 15px;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: #f1c40f;
+            text-decoration: none;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">MyWebsite</div>
+        <h1>Welcome to My Homepage!</h1>
+        <p>Discover, Learn and Explore</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="home">
+
+        <section class="content" id="about">
+            <h2>About Us</h2>
+            <p>
+                Welcome to our website! We are excited to share
+                information, ideas and inspiration with you.
+                Explore our homepage and discover something new.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+                alt="Computer and workspace">
+        </section>
+
+        <section class="content" id="services">
+            <h2>Our Services</h2>
+            <p>
+                We provide creative solutions, useful resources
+                and helpful information to our visitors.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+                alt="People working together">
+        </section>
+
+        <section class="content" id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@mywebsite.com</p>
+            <p>Feel free to get in touch with us!</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 MyWebsite. All Rights Reserved.</p>
+
+        <p>
+            <a href="https://www.facebook.com">Facebook</a> |
+            <a href="https://www.instagram.com">Instagram</a> |
+            <a href="https://www.linkedin.com">LinkedIn</a>
+        </p>
+    </footer>
+
+</body>
+</html>
